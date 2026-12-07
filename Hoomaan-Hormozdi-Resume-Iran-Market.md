@@ -1,76 +1,92 @@
 # Hoomaan Hormozdi
 
-**Senior Frontend Engineer | Frontend Architecture & Technical Leadership**
+Senior Frontend Engineer with 14+ years of experience in software development, specializing in web applications and enterprise frontend solutions.
 
-Tehran, Iran · +98 910 483 9216 · hormozdi.hooman@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/hoomaan-hormozdi)
+Experienced in JavaScript, TypeScript, Angular, and React, with a background in banking, financial services, logistics, and insurance.
 
-## Professional Summary
+Skilled in frontend architecture, component-based development, modular applications, Micro-frontends, performance optimization, and technical leadership. Experienced in leading frontend delivery, conducting code reviews, and collaborating with cross-functional teams.
 
-Senior Frontend Engineer with 14+ years of experience building and evolving web applications across banking, financial services, logistics, and insurance. Experienced in developing enterprise back-office systems, modular frontend architectures, and customer-facing platforms. Strong hands-on background in JavaScript, TypeScript, Angular, and React, with experience in technical leadership, code reviews, frontend standards, and cross-functional delivery.
+## Skills
 
-## Core Skills
+❖ **Languages:** JavaScript, TypeScript, PHP  
+❖ **Frameworks:** React, Angular, Ionic, Vite, Nuxt.js, Express.js  
+❖ **Tools & Technologies:** Git, SASS, PWA, TWA, Figma, Gulp, Web Workers, IndexedDB
 
-- **Languages:** JavaScript, TypeScript, PHP
-- **Frontend:** Angular, React, Ionic, Vite, Nuxt.js
-- **Backend / Runtime:** Express.js
-- **Architecture:** Modular frontend architecture, Micro-frontends, Module Federation, Event Bus, component-based design
-- **Web Technologies:** Progressive Web Apps (PWA), Web Workers, IndexedDB, SASS
-- **Tools:** Git, Figma, Gulp
+## Professional Background
 
-## Professional Experience
+❖ **Logistics:** 5+ years building logistics platforms, operational dashboards, and administrative systems.  
+❖ **Financial Systems:** 4+ years working on banking, payment, and financial software.  
+❖ **Insurance Services:** 1 year developing online insurance platforms and insurance-provider integrations.
 
-### Tosan — Senior Frontend Engineer
-**June 2025 – Present**
+## Contact / Social Media
 
-- Lead frontend development of the Loan Management module within the banking back-office platform.
-- Design and develop Angular applications for loan origination, processing, and lifecycle management.
-- Build reusable components and modular frontend structures to improve consistency and maintainability.
-- Work closely with backend engineers, product managers, business analysts, and QA teams to deliver banking workflows.
-- Conduct code reviews, establish frontend development practices, and provide technical guidance to team members.
-- Identify architectural and implementation bottlenecks and drive improvements in code quality and maintainability.
+❖ **LinkedIn:** [linkedin.com/in/hoomaan-hormozdi](https://www.linkedin.com/in/hoomaan-hormozdi)  
+❖ **Email:** hormozdi.hooman@gmail.com  
+❖ **Mobile Phone:** +98 910 483 9216
 
-### Hesabrayan — Senior Software Engineer
-**May 2024 – April 2025**
+## WORK EXPERIENCE
 
-- Contributed to the development of a configurable platform for accounting and municipal management products.
-- Designed and implemented modular frontend structures to support different product requirements and configurations.
-- Worked with cross-functional teams to translate business requirements into maintainable software capabilities.
+### [Azki.com](https://azki.com) | 2017-04 – 2018-04
 
-### OzonCard — Senior Software Engineer
-**June 2023 – May 2024**
+**Web Developer (Frontend)**
+
+Azki is an online insurance marketplace connecting customers with multiple insurance providers.
+
+- Developed custom animations and UI effects without relying on third-party libraries.
+- Implemented frontend business logic for insurance-provider and merchant requirements.
+- Refactored legacy classes and functions to improve platform stability and maintainability.
+
+### [AloPeyk.com](https://alopeyk.com) | 2018-04 – 2022-09
+
+**Senior Frontend Developer**
+
+AloPeyk is an on-demand logistics platform operating a courier network and a suite of logistics services.
+
+- Maintained and enhanced Angular 4 and Ionic admin panels, adding features such as Uber H3 indexing, phone-based order registration, and advanced filtering.
+- Developed an onboarding platform using Create React App (CRA).
+- Extended AloPeyk’s WooCommerce plugin for integration with Persian online stores.
+- Built the company's website with Nuxt.js, Static Site Generation (SSG), and WebP image optimization.
+- Led frontend delivery activities, including code reviews, task coordination, and supporting other developers.
+
+### [Asan Pardakht](https://asanpardakht.ir) | 2022-09 – 2023-06
+
+**Senior Full-Stack Developer**
+
+Asan Pardakht provides online payment solutions and digital wallet services, including mobile, online, and bill payments.
+
+- Led frontend development of a back-office platform for internal business and operational workflows.
+- Worked on a Progressive Web Application (PWA), using Web Workers and IndexedDB for client-side processing and data handling.
+- Developed a reusable UI kit based on Figma design specifications.
+
+### [OzonCard](https://ozoncard.app) | 2023-06 – 2024-05
+
+**Senior Software Engineer**
+
+OzonCard is a financial platform offering credit, wallet, gift card, and payment-related services through partner purchase locations.
 
 - Helped design and develop a hybrid web application based on modular frontend architecture.
 - Implemented module communication using Event Bus and Module Federation to support independently developed application areas.
 - Developed payment-related workflows, including payment gateway connections and voucher functionality.
 
-### Asan Pardakht — Senior Full-Stack Developer
-**September 2022 – June 2023**
+### [Hesabrayan](https://hesabrayan.com) | 2024-05 – 2025-04
 
-- Led frontend development of a back-office platform for internal business and operational workflows.
-- Improved the PWA implementation using Web Workers and IndexedDB to support more efficient client-side processing and data handling.
-- Developed a reusable UI kit based on shared design principles and Figma specifications.
+**Senior Software Engineer**
 
-### AloPeyk — Senior Frontend Developer
-**April 2018 – September 2022**
+Hesabrayan develops accounting and municipal management software solutions.
 
-- Maintained and extended Angular 4 and Ionic administrative applications used in logistics operations.
-- Implemented features including Uber H3-based geospatial indexing, phone-based order registration, and advanced filtering.
-- Developed an onboarding platform using Create React App (CRA).
-- Extended the company's WooCommerce plugin for integration with online stores.
-- Developed the public website using Nuxt.js, Static Site Generation (SSG), and WebP image optimization.
-- Led frontend delivery activities, including code reviews, task coordination, and supporting other developers.
+- Contributed to the development of a configurable platform for accounting and municipal management products.
+- Designed and implemented modular software structures to support different product requirements and configurations.
+- Collaborated with cross-functional teams to translate business requirements into maintainable software capabilities.
 
-### Azki — Frontend Developer
-**April 2017 – April 2018**
+### [Tosan](https://www.tosan.com) | 2025-06 – Present
 
-- Developed interactive frontend components, custom animations, and UI effects without relying on third-party animation libraries.
-- Implemented frontend business requirements for insurance-provider and merchant integrations.
-- Refactored legacy frontend code to improve maintainability and reduce unnecessary implementation complexity.
+**Senior Frontend Engineer**
 
-## Industry Experience
+Tosan develops banking and financial technology products and solutions.
 
-- **Banking & Financial Services:** Back-office platforms, loan management workflows, payment integrations, and financial applications.
-- **Logistics:** Operational dashboards, order management, geospatial features, onboarding, and e-commerce integrations.
-- **Insurance:** Online insurance workflows and provider integrations.
-
+- Lead frontend development of the Loan Management module within the banking back-office platform.
+- Design and develop Angular applications for loan origination, processing, and lifecycle management.
+- Build reusable components and modular frontend structures to improve consistency and maintainability.
+- Collaborate with backend engineers, product managers, business analysts, and QA teams to deliver banking workflows.
+- Conduct code reviews, establish frontend development practices, and provide technical guidance to team members.
+- Identify architectural and implementation bottlenecks and drive improvements in code quality and maintainability.

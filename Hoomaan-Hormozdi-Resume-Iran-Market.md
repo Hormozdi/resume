@@ -30,7 +30,7 @@ Skilled in frontend architecture, component-based development, modular applicati
 
 **Web Developer (Frontend)**
 
-Azki is an online insurance marketplace connecting customers with multiple insurance providers.
+Azki is an online insurance comparison and purchasing platform that allows customers to review and buy policies from multiple insurance providers.
 
 - Developed custom animations and UI effects without relying on third-party libraries.
 - Implemented frontend business logic for insurance-provider and merchant requirements.
@@ -40,7 +40,7 @@ Azki is an online insurance marketplace connecting customers with multiple insur
 
 **Senior Frontend Developer**
 
-AloPeyk is an on-demand logistics platform operating a courier network and a suite of logistics services.
+AloPeyk is an on-demand logistics and last-mile delivery platform providing courier and transportation services to individuals, retailers, and businesses.
 
 - Maintained and enhanced Angular 4 and Ionic admin panels, adding features such as Uber H3 indexing, phone-based order registration, and advanced filtering.
 - Developed an onboarding platform using Create React App (CRA).
@@ -52,7 +52,7 @@ AloPeyk is an on-demand logistics platform operating a courier network and a sui
 
 **Senior Full-Stack Developer**
 
-Asan Pardakht provides online payment solutions and digital wallet services, including mobile, online, and bill payments.
+Asan Pardakht (AP) is an electronic payment service provider offering payment solutions through POS terminals, internet payment gateways, and mobile channels, as well as services such as bill payment and mobile top-ups.
 
 - Led frontend development of a back-office platform for internal business and operational workflows.
 - Worked on a Progressive Web Application (PWA), using Web Workers and IndexedDB for client-side processing and data handling.
@@ -62,7 +62,7 @@ Asan Pardakht provides online payment solutions and digital wallet services, inc
 
 **Senior Software Engineer**
 
-OzonCard is a financial platform offering credit, wallet, gift card, and payment-related services through partner purchase locations.
+OzonCard is a card-based financial product designed to combine asset management, merchant-specific vouchers and benefits, and credit features within the banking payment network.
 
 - Helped design and develop a hybrid web application based on modular frontend architecture.
 - Implemented module communication using Event Bus and Module Federation to support independently developed application areas.
@@ -72,7 +72,7 @@ OzonCard is a financial platform offering credit, wallet, gift card, and payment
 
 **Senior Software Engineer**
 
-Hesabrayan develops accounting and municipal management software solutions.
+Hesab Rayan Pars develops integrated financial, administrative, and management software under the Mahasban brand, including ERP solutions for private businesses, public organizations, banks, and municipalities.
 
 - Contributed to the development of a configurable platform for accounting and municipal management products.
 - Designed and implemented modular software structures to support different product requirements and configurations.
@@ -82,7 +82,7 @@ Hesabrayan develops accounting and municipal management software solutions.
 
 **Senior Frontend Engineer**
 
-Tosan develops banking and financial technology products and solutions.
+Tosan develops banking and financial technology solutions for banks and financial institutions, covering core and digital banking, cards and payments, business intelligence, and e-government systems.
 
 - Lead frontend development of the Loan Management module within the banking back-office platform.
 - Design and develop Angular applications for loan origination, processing, and lifecycle management.

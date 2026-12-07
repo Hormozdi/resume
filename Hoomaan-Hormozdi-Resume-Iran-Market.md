@@ -8,7 +8,7 @@ Experienced in JavaScript, TypeScript, React, and Angular, with a strong focus o
 
 ❖ **Languages:** JavaScript, TypeScript, PHP  
 ❖ **Frontend:** React, Angular, Ionic  
-❖ **Frameworks & Build Tools:** Vite, Nuxt.js, Express.js  
+❖ **Frameworks & Build Tools:** TanStack Start, Next.js, Vite, Express.js  
 ❖ **Architecture:** Micro-frontends, Module Federation, Event-driven communication  
 ❖ **Web Technologies:** PWA, Web Workers, IndexedDB  
 ❖ **Tools:** Git, SASS, Figma
@@ -40,7 +40,6 @@ AloPeyk is an on-demand logistics and last-mile delivery platform providing cour
 - Maintained and extended Angular 4 and Ionic administrative panels, including geospatial indexing with Uber H3, phone-based order registration, and advanced filtering.
 - Developed an employee onboarding platform using Create React App (CRA).
 - Extended the WooCommerce plugin to support integration with Persian online stores.
-- Built the company website with Nuxt.js, Static Site Generation (SSG), and WebP image optimization.
 - Coordinated frontend delivery through code reviews, task planning, and technical support for other developers.
 
 ### [Asan Pardakht](https://asanpardakht.ir) | 2022-09 – 2023-06
